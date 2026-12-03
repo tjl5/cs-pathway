@@ -131,7 +131,7 @@ export function PlanAhead() {
       actions={
         <>
           <Button size="sm" icon="book" onClick={() => focusLibrary('all')}>
-            Course library
+            Find courses
           </Button>
           <Button size="sm" icon="reset" onClick={() => setAskRebuild(true)}>
             Rebuild plan

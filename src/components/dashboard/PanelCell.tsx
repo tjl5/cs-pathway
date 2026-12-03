@@ -117,6 +117,7 @@ export function PanelCell({
       }}
       className={`dash-cell ${isDragging ? 'moving' : ''} ${live ? 'live' : ''} ${box.h || live?.h ? 'fixed-h' : ''} ${live?.w ? 'live-w' : ''}`}
       style={style}
+      data-panel={id}
       onPointerDown={onPointerDown}
     >
       {children}

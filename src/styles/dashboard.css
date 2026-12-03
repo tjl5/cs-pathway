@@ -337,3 +337,42 @@ html[data-mode='light'] .ec-ready.ok, html[data-mode='light'] .ec-ready.info { f
 .m-tip b { color: rgb(var(--m)); font-family: var(--mono); }
 html[data-mode='light'] .m-tip b { filter: brightness(.75); }
 .metric.on .m-tip { opacity: 1; transform: none; }
+
+/* ---------- Course drawer (electives + library) ---------- */
+.drawer-tabs { position: fixed; right: 0; top: 50%; transform: translate(100%, -50%); z-index: 60; display: flex; flex-direction: column; gap: 8px; align-items: flex-end; transition: transform .45s var(--spring); pointer-events: none; }
+.drawer-tabs.show { transform: translate(0, -50%); pointer-events: auto; }
+.drawer-tab { display: flex; align-items: center; gap: 10px; height: 44px; padding: 0 14px 0 9px; border-radius: 14px 0 0 14px; border: 1px solid var(--line2); border-right: 0;
+  background: linear-gradient(135deg, rgba(var(--accent-rgb), .9), rgba(var(--accent2-rgb), .9)); color: var(--on-accent); font-weight: 700; font-size: 13px; white-space: nowrap;
+  box-shadow: 0 10px 30px -12px rgba(var(--accent2-rgb), .8);
+  /* peeks out ~18px until hovered */
+  transform: translateX(calc(100% - 18px)); transition: transform .4s var(--spring), box-shadow .3s; position: relative; }
+.drawer-tab::before { content: ''; position: absolute; left: 7px; top: 12px; bottom: 12px; width: 3px; border-radius: 99px; background: var(--on-accent); opacity: .55; transition: opacity .2s; }
+.drawer-tab:hover::before, .drawer-tab:focus-visible::before { opacity: 0; }
+.drawer-tab svg, .drawer-tab span { opacity: 0; transition: opacity .2s; }
+.drawer-tab:hover, .drawer-tab:focus-visible { transform: translateX(0); box-shadow: 0 14px 34px -10px rgba(var(--accent2-rgb), .9); }
+.drawer-tab:hover svg, .drawer-tab:hover span, .drawer-tab:focus-visible svg, .drawer-tab:focus-visible span { opacity: 1; }
+
+.course-drawer { position: fixed; top: 84px; bottom: 16px; right: 16px; width: min(440px, calc(100vw - 32px)); z-index: 55; display: flex; flex-direction: column; padding: 14px 14px 0; overflow: hidden;
+  transform: translateX(calc(100% + 32px)); transition: transform .5s var(--spring), opacity .3s; }
+.course-drawer.open { transform: none; }
+.drawer-head { display: flex; align-items: center; gap: 8px; }
+.drawer-head .seg { flex: 1; }
+.drawer-head .seg button { flex: 1; display: inline-flex; align-items: center; justify-content: center; gap: 6px; }
+.drawer-head .seg button[aria-selected='true'] { background: var(--soft2); color: var(--text); }
+.drawer-hint { font-size: 12px; color: var(--faint); margin: 8px 2px 4px; }
+.drawer-body { flex: 1; overflow-y: auto; overscroll-behavior: contain; margin: 0 -14px; padding: 4px 14px 16px; }
+.drawer-body > .panel { background: none; border: 0; box-shadow: none; padding: 6px 0 0; backdrop-filter: none; -webkit-backdrop-filter: none; }
+.drawer-body > .panel::before, .drawer-body > .panel::after { display: none; }
+.drawer-body > .panel > .panel-head { display: none; }
+.drawer-body .ep-grid, .drawer-body .lib-list { max-height: none; overflow: visible; }
+.drawer-body .ep-grid { grid-template-columns: 1fr; }
+.drawer-body .lib-items { grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); }
+.drawer-body .ep-groups { align-self: stretch; }
+.drawer-body .ep-tools .search-box { flex-basis: 100%; }
+
+/* Make room for the drawer on wide screens so Plan ahead stays fully visible beside it */
+main.page { transition: padding-right .5s var(--spring); }
+@media (min-width: 1180px) { main.page.with-drawer { padding-right: 456px; } }
+/* On narrow screens the drawer tucks away while you drag, revealing the terms underneath */
+@media (max-width: 1179px) { .course-drawer.dragging { transform: translateX(calc(100% - 56px)); opacity: .6; } }
+@media (max-width: 900px) { .course-drawer { top: 72px; bottom: 84px; } }

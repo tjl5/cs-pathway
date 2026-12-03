@@ -23,11 +23,10 @@ import { currentTermLabel, stats, sumCredits } from '../lib/planner';
 import { usePlanActions } from '../lib/usePlanActions';
 import { CourseBlock, DragState, type DragInfo } from '../components/dashboard/CourseBlock';
 import { PlanAhead } from '../components/dashboard/PlanAhead';
-import { ElectivePicker } from '../components/dashboard/ElectivePicker';
+import { CourseDrawer, type DrawerTab } from '../components/dashboard/CourseDrawer';
 import {
   DashCtx,
   KeyDatesPanel,
-  LibraryPanel,
   ProgressPanel,
   RequirementsPanel,
   ThisSemesterPanel,
@@ -55,8 +54,6 @@ export const PANELS: PanelDef[] = [
   { id: 'progress', title: 'Progress ring', description: 'Completed, in progress and planned out of 130', defaultVisible: true, Component: ProgressPanel },
   { id: 'semester', title: 'This semester', description: 'Your current courses and load', defaultVisible: true, Component: ThisSemesterPanel },
   { id: 'plan', title: 'Plan ahead', description: 'Drag-and-drop planner with live checks', defaultVisible: true, wide: true, minSpan: 3, Component: PlanAhead },
-  { id: 'electives', title: 'Choose electives', description: 'Search electives with descriptions, then add or drag them into a term', defaultVisible: true, wide: true, minSpan: 3, Component: ElectivePicker },
-  { id: 'library', title: 'Course library', description: 'Search every course and drag it into a term', defaultVisible: false, wide: true, minSpan: 3, Component: LibraryPanel },
   { id: 'finals', title: 'Upcoming finals', description: 'Shown once your schedule has exam dates', defaultVisible: true, Component: UpcomingFinalsPanel },
   { id: 'requirements', title: 'Degree requirements', description: 'Progress bars per requirement type', defaultVisible: false, Component: RequirementsPanel },
   { id: 'dates', title: 'Key semester dates', description: 'UoB calendar 2026–27', defaultVisible: false, Component: KeyDatesPanel },
@@ -165,14 +162,13 @@ export function Dashboard() {
   const [panelDrag, setPanelDrag] = useState<{ id: string; order: string[] } | null>(null);
   const [libFocus, setLibFocus] = useState<{ tab: LibTab; cat: string | null; n: number }>({ tab: 'all', cat: null, n: 0 });
 
-  const focusLibrary = useCallback(
-    (tab: LibTab, cat: string | null = null) => {
-      layout.show('library');
-      setLibFocus((f) => ({ tab, cat, n: f.n + 1 }));
-      setTimeout(() => document.getElementById('library-panel')?.scrollIntoView({ behavior: 'smooth', block: 'start' }), 60);
-    },
-    [layout],
-  );
+  const [drawer, setDrawer] = useState<{ open: boolean; tab: DrawerTab }>({ open: false, tab: 'electives' });
+  const closeDrawer = useCallback(() => setDrawer((x) => ({ ...x, open: false })), []);
+
+  const focusLibrary = useCallback((tab: LibTab, cat: string | null = null) => {
+    setLibFocus((f) => ({ tab, cat, n: f.n + 1 }));
+    setDrawer({ open: true, tab: 'library' });
+  }, []);
 
   const sensors = useSensors(
     useSensor(PointerSensor, { activationConstraint: { distance: 6 } }),
@@ -238,7 +234,7 @@ export function Dashboard() {
   const shown = panelDrag?.order ?? visible;
 
   return (
-    <main className="page" id="main">
+    <main className={`page ${drawer.open && !customizing ? 'with-drawer' : ''}`} id="main">
       <section className="hero">
         <div>
           <span className="eyebrow">
@@ -326,6 +322,7 @@ export function Dashboard() {
                   </div>
                 </SortableContext>
               )}
+              <CourseDrawer open={drawer.open} tab={drawer.tab} onOpen={(tab) => setDrawer({ open: true, tab })} onClose={closeDrawer} />
               <DragOverlay dropAnimation={null}>
                 {active ? (
                   <CourseBlock code={active.code} overlay />
