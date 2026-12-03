@@ -4,6 +4,7 @@ import { Ambient, AppShell } from './components/AppShell';
 import { ComingSoon, Panel } from './components/ui/primitives';
 import { AuthPage } from './pages/AuthPage';
 import { Onboarding } from './pages/Onboarding';
+import { Dashboard } from './pages/Dashboard';
 
 function Placeholder({ title }: { title: string }) {
   return (
@@ -29,7 +30,7 @@ export function App() {
     body = (
       <Routes>
         <Route element={<AppShell />}>
-          <Route index element={<Placeholder title="Dashboard" />} />
+          <Route index element={<Dashboard />} />
           <Route path="schedule" element={<Placeholder title="Schedule" />} />
           <Route path="about" element={<Placeholder title="About" />} />
           <Route path="*" element={<Navigate to="/" replace />} />

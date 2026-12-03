@@ -203,3 +203,4 @@ button.chip:hover:not(:disabled) { background: var(--soft2); transform: translat
   *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; scroll-behavior: auto !important; }
   .blob { animation: none; }
 }
+a.btn { text-decoration: none; color: inherit; }
