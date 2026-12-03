@@ -4,3 +4,4 @@ dist
 *.local
 # Source material kept locally only (contains personal schedule data)
 reference/
+tsconfig.tsbuildinfo

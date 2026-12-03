@@ -2,6 +2,8 @@ import { Navigate, Route, Routes } from 'react-router-dom';
 import { useApp } from './lib/app';
 import { Ambient, AppShell } from './components/AppShell';
 import { ComingSoon, Panel } from './components/ui/primitives';
+import { AuthPage } from './pages/AuthPage';
+import { Onboarding } from './pages/Onboarding';
 
 function Placeholder({ title }: { title: string }) {
   return (
@@ -9,32 +11,35 @@ function Placeholder({ title }: { title: string }) {
       <div className="page-head">
         <h1>{title}</h1>
       </div>
-      <Panel title="Foundation ready">
-        <p className="muted">This page is filled in by a later phase.</p>
-        <ComingSoon name="Study timer" />
+      <Panel title="Coming in the next phase">
+        <ComingSoon name={title} />
       </Panel>
     </main>
   );
 }
 
 export function App() {
-  const { ready, user } = useApp();
+  const { ready, user, program } = useApp();
   if (!ready) return <Ambient />;
+  let body;
+  if (!user) body = <AuthPage />;
+  else if (!user.onboarding.done) body = <Onboarding />;
+  else if (!program) body = null;
+  else
+    body = (
+      <Routes>
+        <Route element={<AppShell />}>
+          <Route index element={<Placeholder title="Dashboard" />} />
+          <Route path="schedule" element={<Placeholder title="Schedule" />} />
+          <Route path="about" element={<Placeholder title="About" />} />
+          <Route path="*" element={<Navigate to="/" replace />} />
+        </Route>
+      </Routes>
+    );
   return (
     <>
       <Ambient />
-      {user ? (
-        <Routes>
-          <Route element={<AppShell />}>
-            <Route index element={<Placeholder title="Dashboard" />} />
-            <Route path="schedule" element={<Placeholder title="Schedule" />} />
-            <Route path="about" element={<Placeholder title="About" />} />
-            <Route path="*" element={<Navigate to="/" replace />} />
-          </Route>
-        </Routes>
-      ) : (
-        <Placeholder title="Sign up (Phase 2)" />
-      )}
+      {body}
     </>
   );
 }
