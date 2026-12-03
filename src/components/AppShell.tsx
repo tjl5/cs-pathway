@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react';
-import { NavLink, Outlet } from 'react-router-dom';
+import { NavLink, Outlet, useLocation } from 'react-router-dom';
 import { useApp } from '../lib/app';
 import { Icon, type IconName } from './ui/Icon';
 import { Button, Modal } from './ui/primitives';
@@ -82,6 +82,11 @@ export function AppShell() {
   const [renaming, setRenaming] = useState(false);
   const close = () => setMenu(null);
   const ref = useClickOutside(menu !== null, close);
+  const { pathname } = useLocation();
+  // Start each page at the top
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, [pathname]);
   useSpecular();
   if (!user) return null;
   const initial = (user.displayName || user.username).trim().charAt(0).toUpperCase();
