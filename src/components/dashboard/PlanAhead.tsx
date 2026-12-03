@@ -1,10 +1,11 @@
-import { useState } from 'react';
+import { useContext, useState } from 'react';
 import { useDroppable } from '@dnd-kit/core';
 import { useSignedIn } from '../../lib/app';
 import { canPlace, capOf, course, nextTermName, scanIssues, sumCredits } from '../../lib/planner';
 import { usePlanActions } from '../../lib/usePlanActions';
 import type { PlanTerm } from '../../lib/types';
 import { CourseBlock, useDragState } from './CourseBlock';
+import { DashCtx } from './panels';
 import { Button, ConfirmModal, Panel } from '../ui/primitives';
 import { Icon } from '../ui/Icon';
 import { useToast } from '../ui/Toast';
@@ -111,6 +112,7 @@ export function PlanAhead() {
   const { derived: d, update, user } = useSignedIn();
   const toast = useToast();
   const { rebuild } = usePlanActions();
+  const { focusLibrary } = useContext(DashCtx);
   const [ask, setAsk] = useState<{ term: PlanTerm; kind: 'clear' | 'delete' } | null>(null);
   const [askRebuild, setAskRebuild] = useState(false);
   const { issues, over } = scanIssues(d);
@@ -127,9 +129,14 @@ export function PlanAhead() {
       title="Plan ahead"
       sub={nIssues ? <span className="bad-text">⚠ {nIssues} issue{nIssues > 1 ? 's' : ''}: check the red markers</span> : 'Drag courses between terms. Caps and prerequisites are checked as you drag.'}
       actions={
-        <Button size="sm" icon="reset" onClick={() => setAskRebuild(true)}>
-          Rebuild plan
-        </Button>
+        <>
+          <Button size="sm" icon="book" onClick={() => focusLibrary('all')}>
+            Course library
+          </Button>
+          <Button size="sm" icon="reset" onClick={() => setAskRebuild(true)}>
+            Rebuild plan
+          </Button>
+        </>
       }
     >
       {d.plan.length === 0 && (

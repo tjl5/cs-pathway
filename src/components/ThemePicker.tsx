@@ -35,6 +35,24 @@ export function ThemePicker({ value, onChange }: { value: ThemeChoice; onChange:
           <Icon name="sun" size={13} /> Light
         </button>
       </div>
+      <div className="seg" role="group" aria-label="Look" style={{ marginTop: 8 }}>
+        <button
+          type="button"
+          aria-pressed={(value.style ?? 'glass') === 'glass'}
+          title="Frosted panels, soft colour blobs and highlights"
+          onClick={() => onChange({ ...value, style: 'glass' })}
+        >
+          <Icon name="sparkle" size={13} /> Glass
+        </button>
+        <button
+          type="button"
+          aria-pressed={value.style === 'static'}
+          title="Plain solid panels with no blur, blobs or motion"
+          onClick={() => onChange({ ...value, style: 'static' })}
+        >
+          <Icon name="grid" size={13} /> Static
+        </button>
+      </div>
     </div>
   );
 }

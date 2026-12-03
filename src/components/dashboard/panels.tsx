@@ -4,7 +4,7 @@ import { useDroppable } from '@dnd-kit/core';
 import { useSignedIn } from '../../lib/app';
 import { course, currentTermLabel, requirementBreakdown, scanIssues, stats, status, sumCredits, termById, type Status } from '../../lib/planner';
 import { dayDiff, finalsTimeline, fmtDate, fmtRange, parseDate, prepLabel, todayISO } from '../../lib/schedule';
-import type { CourseType, SlotKind } from '../../lib/types';
+import type { CourseType } from '../../lib/types';
 import { CourseBlock, useDragState } from './CourseBlock';
 import { Chip, Panel } from '../ui/primitives';
 import { Icon } from '../ui/Icon';
@@ -18,21 +18,32 @@ export const DashCtx = createContext<{ focusLibrary: (tab: LibTab, cat?: string 
 });
 
 // ---------- Progress ring ----------
+type Metric = 'done' | 'cur' | 'plan' | 'avail';
 export function ProgressPanel() {
   const { derived: d } = useSignedIn();
   const st = stats(d);
+  const [focus, setFocus] = useState<Metric | null>(null);
   const R = 72, L = 2 * Math.PI * R;
+  const planned = Math.min(st.plan, st.total - st.done - st.cur);
+  const metrics: { k: Metric; label: string; v: number; varName: string; explain: string }[] = [
+    { k: 'done', label: 'Completed', v: st.done, varName: '--done', explain: 'credit hours from courses you have passed' },
+    { k: 'cur', label: 'In progress', v: st.cur, varName: '--cur', explain: 'credit hours you are taking this semester' },
+    { k: 'plan', label: 'Planned', v: planned, varName: '--plan', explain: 'credit hours placed in future terms in Plan ahead' },
+    { k: 'avail', label: 'Unplanned', v: st.unplanned, varName: '--avail', explain: 'credit hours that still need a term' },
+  ];
   let acc = 0;
-  const seg = (v: number, varName: string) => {
-    const len = (v / st.total) * L;
+  const seg = (m: (typeof metrics)[number]) => {
+    const len = (m.v / st.total) * L;
     const gap = len > 4 ? 3 : 0;
+    const on = focus === m.k;
     const el = (
       <circle
-        key={varName}
+        key={m.k}
         r={R}
         cx={85}
         cy={85}
-        style={{ stroke: `rgb(var(${varName}))`, filter: `drop-shadow(0 0 6px rgba(var(${varName}),.6))` }}
+        className={`seg-${m.k} ${focus && !on ? 'dim' : ''} ${on ? 'on' : ''}`}
+        style={{ stroke: `rgb(var(${m.varName}))`, filter: `drop-shadow(0 0 ${on ? 12 : 6}px rgba(var(${m.varName}),${on ? 0.9 : 0.6}))` }}
         strokeDasharray={`${Math.max(0, len - gap)} ${L}`}
         strokeDashoffset={-acc}
       />
@@ -40,47 +51,57 @@ export function ProgressPanel() {
     acc += len;
     return el;
   };
-  const pct = Math.round((st.done / st.total) * 100);
+  const pctOf = (v: number) => Math.round((v / st.total) * 100);
+  const f = metrics.find((m) => m.k === focus);
   const last = [...d.plan].reverse().find((t) => t.courses.length);
   return (
     <Panel title="Progress" sub={`${st.total} credit hours total`}>
       <div className="ring-wrap">
-        <div className="ring" role="img" aria-label={`${pct}% of the degree completed`}>
+        <div className="ring" role="img" aria-label={`${pctOf(st.done)}% of the degree completed`}>
           <svg viewBox="0 0 170 170">
             <circle r={R} cx={85} cy={85} className="ring-track" />
-            {seg(st.done, '--done')}
-            {seg(st.cur, '--cur')}
-            {seg(Math.min(st.plan, st.total - st.done - st.cur), '--plan')}
+            {metrics.filter((m) => m.k !== 'avail').map(seg)}
           </svg>
           <div className="center">
             <div>
-              <div className="pct">{pct}%</div>
+              <div className="pct" style={f ? { color: `rgb(var(${f.varName}))` } : undefined}>{pctOf(f ? f.v : st.done)}%</div>
               <div className="pct-s">
-                of {st.total} credits
+                {f ? f.label.toLowerCase() : 'of ' + st.total + ' credits'}
                 <br />
-                completed
+                {f ? `${f.v} of ${st.total} credits` : 'completed'}
               </div>
             </div>
           </div>
         </div>
-        <div className="legend">
-          <div>
-            <i className="dot d-done" />
-            Completed<b>{st.done}</b>
-          </div>
-          <div>
-            <i className="dot d-cur" />
-            In progress<b>{st.cur}</b>
-          </div>
-          <div>
-            <i className="dot d-plan" />
-            Planned<b>{st.plan}</b>
-          </div>
-          <div>
-            <i className="dot d-avail" />
-            Unplanned<b>{st.unplanned}</b>
-          </div>
-        </div>
+        <ul className="metric-list" onMouseLeave={() => setFocus(null)}>
+          {metrics.map((m) => (
+            <li
+              key={m.k}
+              tabIndex={0}
+              className={`metric m-${m.k} ${focus === m.k ? 'on' : ''} ${focus && focus !== m.k ? 'dim' : ''}`}
+              style={{ '--m': `var(${m.varName})` } as React.CSSProperties}
+              onMouseEnter={() => setFocus(m.k)}
+              onFocus={() => setFocus(m.k)}
+              onBlur={() => setFocus(null)}
+              aria-describedby={`metric-tip-${m.k}`}
+            >
+              <div className="m-top">
+                <i className={`dot d-${m.k}`} />
+                <span>{m.label}</span>
+                <b>{m.v}</b>
+              </div>
+              <div className="m-bar">
+                <i style={{ width: `${pctOf(m.v)}%` }} />
+              </div>
+              <div className="m-tip" role="tooltip" id={`metric-tip-${m.k}`}>
+                <b>
+                  {m.v} of {st.total} · {pctOf(m.v)}%
+                </b>{' '}
+                {m.explain}.
+              </div>
+            </li>
+          ))}
+        </ul>
       </div>
       {st.unplanned === 0 && last ? (
         <div className="callout green">
@@ -223,53 +244,6 @@ export function RequirementsPanel() {
             </div>
           );
         })}
-      </div>
-    </Panel>
-  );
-}
-
-// ---------- Electives tracker ----------
-export function ElectivesPanel() {
-  const { derived: d, openCourse } = useSignedIn();
-  const { focusLibrary } = useContext(DashCtx);
-  const has = (c: string) => d.passed.has(c) || d.current.has(c) || d.where.has(c);
-  const row = (kind: SlotKind, tab: LibTab, cat: string | null) => {
-    const g = d.program.electiveGroups[kind];
-    const picked = g.codes.filter(has);
-    const credits = sumCredits(d.program, picked);
-    const need = kind === 'ME' ? Math.max(0, Math.ceil(((g.credits ?? 12) - credits) / 3)) : picked.length ? 0 : 1;
-    return (
-      <div className="elec-row" key={kind}>
-        <div className="lbl">
-          <span>{g.label}</span>
-          <span>{kind === 'ME' ? `${Math.min(credits, g.credits ?? 12)}/${g.credits ?? 12} cr` : picked.length ? '✓' : '0/1'}</span>
-        </div>
-        <div className="chips">
-          {picked.map((c) => {
-            const s = status(d, c);
-            return (
-              <Chip key={c} dot={s} onClick={() => openCourse(c)}>
-                <span className="mono">{c}</span>
-                <span className="t">{course(d, c).title}</span>
-              </Chip>
-            );
-          })}
-          {Array.from({ length: need }, (_, i) => (
-            <Chip key={i} tone="empty" onClick={() => focusLibrary(tab, cat)}>
-              + Pick one
-            </Chip>
-          ))}
-        </div>
-      </div>
-    );
-  };
-  return (
-    <Panel title="Electives tracker" sub="Pick one opens the course library">
-      <div className="elec">
-        {row('ME', 'me', null)}
-        {row('GSE-S', 'gse', 'gse-sci')}
-        {row('GSE-B', 'gse', 'gse-bus')}
-        {row('GSE-H', 'gse', 'gse-hum')}
       </div>
     </Panel>
   );

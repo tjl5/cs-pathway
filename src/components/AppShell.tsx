@@ -24,6 +24,7 @@ export function useSpecular() {
   useEffect(() => {
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
     const onMove = (e: PointerEvent) => {
+      if (document.documentElement.dataset.style === 'static') return;
       const el = (e.target as Element | null)?.closest?.('.glass, .block') as HTMLElement | null;
       if (!el) return;
       const r = el.getBoundingClientRect();

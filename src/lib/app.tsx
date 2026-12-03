@@ -81,7 +81,7 @@ export function AppProvider({ children }: { children: ReactNode }) {
   }, [user?.programId]);
 
   const theme = preview ?? user?.theme ?? { palette: 'midnight', mode: 'dark' };
-  useEffect(() => applyTheme(theme), [theme.palette, theme.mode]); // eslint-disable-line react-hooks/exhaustive-deps
+  useEffect(() => applyTheme(theme), [theme.palette, theme.mode, theme.style]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const update = useCallback((fn: (u: User) => User) => {
     setUser((prev) => {

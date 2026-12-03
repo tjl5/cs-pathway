@@ -204,3 +204,27 @@ button.chip:hover:not(:disabled) { background: var(--soft2); transform: translat
   .blob { animation: none; }
 }
 a.btn { text-decoration: none; color: inherit; }
+
+/* ---------- Static look: no glass, blobs, highlights or motion ---------- */
+html[data-style='static'] { --surface: color-mix(in srgb, var(--text) 5%, var(--bg)); }
+html[data-style='static'][data-mode='light'] { --surface: color-mix(in srgb, #fff 75%, var(--bg)); }
+html[data-style='static'] .ambient { display: none; }
+html[data-style='static'] .glass {
+  background: var(--surface);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  border-color: var(--line2);
+  box-shadow: 0 1px 2px var(--shadow);
+}
+html[data-style='static'] .glass::before,
+html[data-style='static'] .glass::after,
+html[data-style='static'] .block::after { display: none; }
+html[data-style='static'] .modal-wrap,
+html[data-style='static'] .block.ghost,
+html[data-style='static'] .drop-hint { backdrop-filter: none; -webkit-backdrop-filter: none; }
+html[data-style='static'] .modal-wrap { background: color-mix(in srgb, var(--bg) 80%, transparent); }
+html[data-style='static'] *,
+html[data-style='static'] *::before,
+html[data-style='static'] *::after { animation-duration: 0s !important; animation-iteration-count: 1 !important; transition-duration: 0s !important; }
+html[data-style='static'] .block:hover,
+html[data-style='static'] .ecard:hover { transform: none; }

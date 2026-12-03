@@ -46,3 +46,4 @@ html[data-mode='light'] .entry-top .mono { filter: brightness(.85); }
   .form-grid.three { grid-template-columns: 1fr 1fr; }
   .form-grid.three .field:first-child { grid-column: 1 / -1; }
 }
+.sched-soon { margin-bottom: 16px; }

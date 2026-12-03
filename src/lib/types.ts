@@ -109,6 +109,8 @@ export type Mode = 'light' | 'dark';
 export interface ThemeChoice {
   palette: PaletteId;
   mode: Mode;
+  /** 'glass' (default): frosted panels, blobs and highlights. 'static': plain solid panels, no effects. */
+  style?: 'glass' | 'static';
 }
 
 export interface UniversityRequest {
@@ -136,7 +138,7 @@ export interface User {
   plan: PlanTerm[];
   schedule: ScheduleEntry[];
   theme: ThemeChoice;
-  dashboard: { order: string[]; hidden: string[] };
+  dashboard: { order: string[]; hidden: string[]; sizes?: Record<string, { span: number; h?: number }> };
   universityRequest?: UniversityRequest;
   onboarding: { done: boolean; step: number };
   createdAt: string;

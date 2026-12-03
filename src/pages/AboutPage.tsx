@@ -4,6 +4,7 @@ import { Icon, type IconName } from '../components/ui/Icon';
 
 const COMING: [string, string, IconName][] = [
   ['Transcript import', 'Upload once, details extracted, document discarded, updated each new semester.', 'upload'],
+  ['SIS schedule import', 'Upload a screenshot of your registration and your timetable and finals fill in automatically.', 'calendar'],
   ['Cross-device sync and real accounts', 'Sign in anywhere and pick up where you left off.', 'sync'],
   ['More universities and majors', 'More programs as outlines come in.', 'school'],
   ['University request counts', 'See how many students asked for your university.', 'chart'],

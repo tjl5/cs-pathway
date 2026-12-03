@@ -194,6 +194,31 @@ export function placeCourse(d: Derived, code: string, termId: string): { plan: P
 export const removeFromPlan = (plan: PlanTerm[], code: string) =>
   plan.map((t) => ({ ...t, courses: t.courses.filter((c) => c !== code) }));
 
+/**
+ * Remove a course from the plan. A real elective leaves its placeholder slot behind in the same
+ * spot (e.g. "ITXX Elective 2"), as long as that elective group still needs a pick.
+ */
+export function removeCourse(d: Derived, code: string): { plan: PlanTerm[]; restored: string | null } {
+  const termId = d.where.get(code);
+  const plan = removeFromPlan(d.plan, code);
+  const sk = slotKindFor(course(d, code));
+  if (!termId || !sk) return { plan, restored: null };
+  const g = d.program.electiveGroups[sk];
+  const inPlan = new Set(plan.flatMap((t) => t.courses));
+  const has = (c: string) => d.passed.has(c) || d.current.has(c) || inPlan.has(c);
+  const picked = g.codes.filter(has).length;
+  const slots = Object.entries(d.program.courses).filter(([, c]) => c.slot === sk).map(([k]) => k);
+  const openSlots = slots.filter((k) => inPlan.has(k)).length;
+  if (picked + openSlots >= g.count) return { plan, restored: null };
+  const slot = slots.find((k) => !inPlan.has(k));
+  if (!slot) return { plan, restored: null };
+  const i = d.plan.find((t) => t.id === termId)!.courses.indexOf(code);
+  return {
+    plan: plan.map((t) => (t.id === termId ? { ...t, courses: [...t.courses.slice(0, i), slot, ...t.courses.slice(i)] } : t)),
+    restored: slot,
+  };
+}
+
 export function scanIssues(d: Derived) {
   const issues: Record<string, string[]> = {};
   for (const t of d.plan)

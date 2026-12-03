@@ -4,7 +4,7 @@ import { currentTermLabel } from '../lib/planner';
 import { colourIndex, findClashes, findExamClashes, fmtDate, fmtRange, toMin } from '../lib/schedule';
 import { tokens } from '../lib/themes';
 import { DAY_SHORT, DAYS, type Day, type Meeting, type ScheduleEntry } from '../lib/types';
-import { Button, ConfirmModal, Panel } from '../components/ui/primitives';
+import { Button, ComingSoon, ConfirmModal, Panel } from '../components/ui/primitives';
 import { Icon } from '../components/ui/Icon';
 import { useToast } from '../components/ui/Toast';
 import { ScheduleSvg } from '../components/schedule/ScheduleSvg';
@@ -188,6 +188,14 @@ export function SchedulePage() {
             Add class section
           </Button>
         </div>
+      </div>
+
+      <div className="sched-soon">
+        <ComingSoon
+          name="SIS schedule import"
+          description="Upload a screenshot of your SIS registration and your sections, instructors, rooms and finals fill in automatically."
+          icon="upload"
+        />
       </div>
 
       {(clashes.length > 0 || examClashes.length > 0) && (

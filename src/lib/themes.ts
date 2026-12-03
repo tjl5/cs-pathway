@@ -157,6 +157,7 @@ export function applyTheme(theme: ThemeChoice) {
   const root = document.documentElement;
   root.dataset.palette = theme.palette;
   root.dataset.mode = theme.mode;
+  root.dataset.style = theme.style ?? 'glass';
   const set = (k: string, v: string | number) => root.style.setProperty(k, String(v));
   set('--bg', t.bg);
   set('--bg2', t.bg2);

@@ -1,6 +1,6 @@
 import { useCallback } from 'react';
 import { useSignedIn } from './app';
-import { canPlace, course, generatePlan, placeCourse, removeFromPlan, termById } from './planner';
+import { canPlace, course, generatePlan, placeCourse, removeCourse, termById } from './planner';
 import { useToast } from '../components/ui/Toast';
 
 export function shakeTerm(termId: string) {
@@ -38,9 +38,18 @@ export function usePlanActions() {
     (code: string) => {
       const from = termById(d, d.where.get(code));
       if (!from) return;
-      update((u) => ({ ...u, plan: removeFromPlan(u.plan, code) }));
+      const { plan, restored } = removeCourse(d, code);
+      update((u) => ({ ...u, plan }));
       const c = course(d, code);
-      toast(`Removed ${c.slot ? c.title : code} from ${from.name}`, 'info', 'It’s back in the course library whenever you need it.');
+      toast(
+        `Removed ${c.slot ? c.title : code} from ${from.name}`,
+        'info',
+        restored
+          ? `The “${course(d, restored).title}” slot is back in ${from.name}. Pick another one in Choose electives.`
+          : c.slot
+            ? 'Pick a real elective in Choose electives to fill this spot.'
+            : 'It’s back in the course library whenever you need it.',
+      );
     },
     [d, update, toast],
   );
