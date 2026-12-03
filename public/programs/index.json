@@ -1,0 +1,12 @@
+{
+  "programs": [
+    {
+      "id": "uob-bsc-cs-2024",
+      "university": "University of Bahrain",
+      "universityShort": "UoB",
+      "name": "B.Sc. Computer Science (2024 plan)",
+      "file": "uob-bsc-cs-2024.json",
+      "available": true
+    }
+  ]
+}

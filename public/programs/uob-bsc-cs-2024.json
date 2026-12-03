@@ -1,0 +1,2041 @@
+{
+  "id": "uob-bsc-cs-2024",
+  "university": "University of Bahrain",
+  "universityShort": "UoB",
+  "name": "B.Sc. Computer Science (2024 plan)",
+  "version": "2024",
+  "totalCredits": 130,
+  "caps": {
+    "regular": 19,
+    "graduating": 22,
+    "summer": 10,
+    "summerMaxCourses": 3
+  },
+  "requirementTargets": {
+    "UR": {
+      "label": "University Requirement",
+      "target": 11
+    },
+    "CR": {
+      "label": "College Requirement",
+      "target": 26
+    },
+    "MSR": {
+      "label": "Major Support",
+      "target": 10
+    },
+    "MR": {
+      "label": "Major Requirement",
+      "target": 58
+    },
+    "ME": {
+      "label": "Major Electives",
+      "target": 12
+    },
+    "GSE": {
+      "label": "General Studies",
+      "target": 10
+    },
+    "TR": {
+      "label": "Industrial Training",
+      "target": 3
+    }
+  },
+  "typeNames": {
+    "MR": "Major Requirement",
+    "CR": "College Requirement",
+    "MSR": "Major Support Requirement",
+    "UR": "University Requirement",
+    "ME": "Major Elective",
+    "GSE": "General Studies Elective",
+    "TR": "Training (CR)"
+  },
+  "categories": {
+    "core-mr": "Core Computer Science",
+    "core-cr": "College Requirements",
+    "core-msr": "Math & Science Support",
+    "core-ur": "University Requirements",
+    "core-tr": "Industrial Training",
+    "me-ai": "AI & Data Science",
+    "me-se": "Software Engineering & Product",
+    "me-sys": "Systems, Graphics & Theory",
+    "me-db": "Databases",
+    "me-web": "Web, Mobile & Multimedia",
+    "me-cloud": "Cloud Computing",
+    "me-cyber": "Cybersecurity",
+    "me-topics": "Selected Topics & Co-op",
+    "gse-sci": "Science",
+    "gse-bus": "Business",
+    "gse-hum": "Humanities & Social Sciences"
+  },
+  "semesters": [
+    {
+      "id": "y1s1",
+      "label": "Year 1 · Semester 1",
+      "number": 1,
+      "kind": "regular",
+      "courses": [
+        "ITCE 101",
+        "ITCS 106",
+        "ENGL 157",
+        "MATHS 101",
+        "PHYCS 101"
+      ]
+    },
+    {
+      "id": "y1s2",
+      "label": "Year 1 · Semester 2",
+      "number": 2,
+      "kind": "regular",
+      "courses": [
+        "ITCS 107",
+        "GSE-S",
+        "ARAB 110",
+        "MATHS 102"
+      ]
+    },
+    {
+      "id": "y2s3",
+      "label": "Year 2 · Semester 3",
+      "number": 3,
+      "kind": "regular",
+      "courses": [
+        "ISLM 101",
+        "ITCS 214",
+        "STAT 273",
+        "ITNE 233",
+        "ITCS 258"
+      ]
+    },
+    {
+      "id": "y2s4",
+      "label": "Year 2 · Semester 4",
+      "number": 4,
+      "kind": "regular",
+      "courses": [
+        "ITCC 240",
+        "ITCS 223",
+        "ITCS 285",
+        "ENGL 219",
+        "MATHS 211"
+      ]
+    },
+    {
+      "id": "y3s5",
+      "label": "Year 3 · Semester 5",
+      "number": 5,
+      "kind": "regular",
+      "courses": [
+        "ITCS 347",
+        "ITCS 316",
+        "ITCS 333",
+        "ITSE 389",
+        "ITCS 396",
+        "GSE-B"
+      ]
+    },
+    {
+      "id": "y3s6",
+      "label": "Year 3 · Semester 6",
+      "number": 6,
+      "kind": "regular",
+      "courses": [
+        "ITCS 317",
+        "ITCS 325",
+        "ITCS 303",
+        "HIST 122",
+        "ITCS 355",
+        "ITSE 489"
+      ]
+    },
+    {
+      "id": "y3su",
+      "label": "Industrial Training (summer)",
+      "number": 6,
+      "kind": "summer",
+      "courses": [
+        "ITCS 483"
+      ]
+    },
+    {
+      "id": "y4s7",
+      "label": "Year 4 · Semester 7",
+      "number": 7,
+      "kind": "regular",
+      "courses": [
+        "ITCS 428",
+        "ITCS 433",
+        "ME-1",
+        "ME-2",
+        "ITCS 498"
+      ]
+    },
+    {
+      "id": "y4s8",
+      "label": "Year 4 · Semester 8",
+      "number": 8,
+      "kind": "regular",
+      "courses": [
+        "HRLC 107",
+        "ME-3",
+        "ME-4",
+        "GSE-H",
+        "ITCS 441"
+      ]
+    }
+  ],
+  "electiveGroups": {
+    "ME": {
+      "label": "Major electives",
+      "slot": "ME",
+      "count": 4,
+      "credits": 12,
+      "codes": [
+        "ITCS 400",
+        "ITCS 416",
+        "ITCS 437",
+        "ITCS 443",
+        "ITCS 444",
+        "ITCS 449",
+        "ITCS 453",
+        "ITCS 455",
+        "ITCS 457",
+        "ITCS 458",
+        "ITCS 461",
+        "ITCS 464",
+        "ITCS 465",
+        "ITCS 484",
+        "ITCS 485",
+        "ITCS 496",
+        "ITSE 403",
+        "ITSE 406",
+        "ITSE 476",
+        "ITCC 434",
+        "ITCC 441",
+        "ITCC 442",
+        "ITCC 446",
+        "ITCY 410",
+        "ITCY 420",
+        "ITCY 481",
+        "ITTS 401",
+        "ITTS 402",
+        "ITTS 403"
+      ]
+    },
+    "GSE-S": {
+      "label": "General studies · Science",
+      "slot": "GSE-S",
+      "count": 1,
+      "codes": [
+        "PHYCS 102",
+        "CHEMY 101",
+        "BIOLS 102"
+      ]
+    },
+    "GSE-B": {
+      "label": "General studies · Business",
+      "slot": "GSE-B",
+      "count": 1,
+      "codes": [
+        "ACC 112",
+        "MGT 230",
+        "MKT 261",
+        "ECON 140"
+      ]
+    },
+    "GSE-H": {
+      "label": "General studies · Humanities & Social",
+      "slot": "GSE-H",
+      "count": 1,
+      "codes": [
+        "ARAB 141",
+        "ARAB 242",
+        "ART 133",
+        "ART 141",
+        "ART 221",
+        "CHL 101",
+        "EDAR 126",
+        "EDPS 144",
+        "ENGL 130",
+        "FREN 141",
+        "GERM 101",
+        "HISTO 212",
+        "HISTO 281",
+        "ISLM 114",
+        "ISLM 136",
+        "ISLM 141",
+        "ISLM 252",
+        "JAPN 101",
+        "KL 101",
+        "LAW 101",
+        "LAW 102",
+        "LAW 106",
+        "PSYC 103",
+        "PSYC 120",
+        "PSYC 211",
+        "SOCIO 161",
+        "SOCIO 181",
+        "SOCIO 191",
+        "SOCIO 224",
+        "SOCIO 226",
+        "SPAN 101",
+        "TL 101"
+      ]
+    }
+  },
+  "courses": {
+    "ITCE 101": {
+      "title": "Computer Technologies",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "MR",
+      "prereqs": [],
+      "majorGpa": true,
+      "category": "core-mr",
+      "description": "This course introduces the basics of computer information systems and IT terminology. Topics include hardware components, system software, and application software, software and hardware installation, upgrade, and troubleshooting, representation of textual and numerical data, problem solving principles, programming languages fundamentals, language translation and interpretation, communication, networking, and Internet basics, network services, network layers and protocols.",
+      "difficulty": 1.5,
+      "difficultyReason": "Broad survey with little depth; mostly terminology and concepts."
+    },
+    "ITCS 106": {
+      "title": "Computer Programming I",
+      "lec": 3,
+      "prac": 2,
+      "credits": 4,
+      "type": "CR",
+      "prereqs": [],
+      "majorGpa": true,
+      "category": "core-cr",
+      "description": "This course covers key concepts of object-oriented programming. Topics include object oriented design, encapsulation, event handlers, memory management, arrays, exception handlers, searching algorithms, programming applications.",
+      "difficulty": 3,
+      "difficultyReason": "First real programming course; the lab hours and steady practice make it a step up for beginners."
+    },
+    "ENGL 157": {
+      "title": "English for Information Technology",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "CR",
+      "prereqs": [],
+      "majorGpa": false,
+      "category": "core-cr",
+      "description": "This is the first in a two-part series of language courses for IT students. It focuses on developing students’ grammar and writing skills, specifically essay and summary writing. The level of this course is upper-intermediate (B2).",
+      "difficulty": 2,
+      "difficultyReason": "Upper-intermediate (B2) writing; manageable with consistent essay practice."
+    },
+    "MATHS 101": {
+      "title": "Calculus I",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "CR",
+      "prereqs": [],
+      "majorGpa": false,
+      "category": "core-cr",
+      "description": "Algebra. Functions and graphs. Trigonometry. Conic sections. Limits and continuity. Derivatives and integrals. Applications of derivatives which include mean value theorem, extrema of functions and optimization. Definite integrals and the Fundamental Theorem of Calculus.",
+      "difficulty": 3,
+      "difficultyReason": "Limits, derivatives and integrals: standard first-year maths that rewards drilling problems.",
+      "topics": [
+        "Functions & graphs",
+        "Trigonometry",
+        "Conic sections",
+        "Limits & continuity",
+        "Derivatives",
+        "Integrals",
+        "Mean value theorem",
+        "Optimization",
+        "Fundamental Theorem of Calculus"
+      ]
+    },
+    "PHYCS 101": {
+      "title": "General Physics I",
+      "lec": 3,
+      "prac": 3,
+      "credits": 4,
+      "type": "MSR",
+      "prereqs": [],
+      "majorGpa": false,
+      "category": "core-msr",
+      "description": "Units and measurements; brief review of vectors; Newton’s laws of motion; projectile motion; work and energy; impulse and momentum; rotational dynamics; equilibrium of a rigid body; periodic motion.",
+      "difficulty": 3,
+      "difficultyReason": "Mechanics with weekly labs; problem solving plus lab reports.",
+      "topics": [
+        "Vectors",
+        "Newton’s laws",
+        "Projectile motion",
+        "Work & energy",
+        "Impulse & momentum",
+        "Rotational dynamics",
+        "Rigid-body equilibrium",
+        "Periodic motion"
+      ]
+    },
+    "ITCS 107": {
+      "title": "Computer Programming II",
+      "lec": 3,
+      "prac": 2,
+      "credits": 4,
+      "type": "CR",
+      "prereqs": [
+        "ITCS 106"
+      ],
+      "majorGpa": true,
+      "category": "core-cr",
+      "description": "This course covers key concepts of object-oriented programming. Topics include object oriented design, encapsulation, event handlers, memory management, arrays, exception handlers, searching algorithms, programming applications.",
+      "difficulty": 3.5,
+      "difficultyReason": "Deeper OOP, larger programs, more debugging; the base for Data Structures."
+    },
+    "ARAB 110": {
+      "title": "Arabic Language Skills",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "UR",
+      "prereqs": [],
+      "majorGpa": false,
+      "category": "core-ur",
+      "description": "This course focuses on basic Arabic skills including form, function, and meaning. It also helps the student to appreciate and understand structures and approach them from a critical point of view, through various genres in literature.",
+      "difficulty": 1.5,
+      "difficultyReason": "Language and literature appreciation; light workload."
+    },
+    "MATHS 102": {
+      "title": "Calculus II",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "MSR",
+      "prereqs": [
+        "MATHS 101"
+      ],
+      "majorGpa": false,
+      "category": "core-msr",
+      "description": "Applications of definite integrals, including areas, volumes and surface areas of solids of revolution, arc length and centroids. Transcendental functions, indeterminate form and L’Hopital’s Rule. Techniques of integration and improper integrals. Infinite series, power series. Maclaurin and Taylor Theorem.",
+      "difficulty": 3.5,
+      "difficultyReason": "Integration techniques and infinite series trip many students up.",
+      "topics": [
+        "Areas & volumes of revolution",
+        "Arc length",
+        "Transcendental functions",
+        "L’Hôpital’s rule",
+        "Integration techniques",
+        "Improper integrals",
+        "Infinite & power series",
+        "Taylor & Maclaurin"
+      ]
+    },
+    "ISLM 101": {
+      "title": "Islamic Culture",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "UR",
+      "prereqs": [],
+      "majorGpa": false,
+      "category": "core-ur",
+      "description": "An introduction to the general outline and principles of Islamic culture, its general characteristics, its relationships with other cultures, general principles of Islam in beliefs, worship, legislation and ethics.",
+      "difficulty": 1.5,
+      "difficultyReason": "Reading-based, concept recall; light load."
+    },
+    "ITCS 214": {
+      "title": "Data Structures",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "CR",
+      "prereqs": [
+        "ITCS 107"
+      ],
+      "majorGpa": true,
+      "category": "core-cr",
+      "description": "This course covers data structures and their implementations in an object-oriented programming language. Topics include subtyping, abstract base class, lists, stacks, queues, trees, graphs, hash tables, strategies for choosing appropriate data structure.",
+      "difficulty": 4,
+      "difficultyReason": "A gateway course: implementing lists, trees and graphs takes real practice, and much of the major depends on it."
+    },
+    "STAT 273": {
+      "title": "Probability and Statistics",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "CR",
+      "prereqs": [
+        "MATHS 101"
+      ],
+      "majorGpa": false,
+      "category": "core-cr",
+      "description": "Descriptive statistics, introduction to probability and probability distributions, some probability densities, sampling distributions, central limit theorem, t and F distributions, estimation, tests of hypotheses, goodness of fit tests, regression and correlation.",
+      "difficulty": 3,
+      "difficultyReason": "Formula-heavy but predictable; hypothesis testing is the tricky part.",
+      "topics": [
+        "Descriptive statistics",
+        "Probability",
+        "Distributions",
+        "Sampling",
+        "Central limit theorem",
+        "t & F distributions",
+        "Estimation",
+        "Hypothesis tests",
+        "Regression & correlation"
+      ]
+    },
+    "ITNE 233": {
+      "title": "Computer Networks",
+      "lec": 3,
+      "prac": 2,
+      "credits": 4,
+      "type": "MR",
+      "prereqs": [
+        "ITCE 101",
+        "ITCS 106"
+      ],
+      "majorGpa": true,
+      "category": "core-mr",
+      "description": "The course provides a comprehensive understanding of network architectures, protocols, and communication models. Topics include network applications, topologies, IP addressing, subnetting, and routing protocols, Ethernet, TCP/IP, Wi-Fi, VLANs and DNS, configuring and managing network devices such as routers and switches.",
+      "difficulty": 3.5,
+      "difficultyReason": "Subnetting and protocol detail plus hands-on router/switch labs."
+    },
+    "ITCS 258": {
+      "title": "Discrete Structures",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "CR",
+      "prereqs": [
+        "ITCS 106",
+        "MATHS 101"
+      ],
+      "majorGpa": true,
+      "category": "core-cr",
+      "description": "This course covers basic discrete structures that are the backbones of computer science. Topics include logic, predicate calculus, proofs, sets, relations, recurrence relations, graphs, and trees.",
+      "difficulty": 3.5,
+      "difficultyReason": "Your first proof-based course; logic and induction feel abstract at first."
+    },
+    "ITCC 240": {
+      "title": "Fundamentals of Cloud Computing",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "MR",
+      "prereqs": [
+        "ITCE 101",
+        "ITCS 107"
+      ],
+      "majorGpa": true,
+      "category": "core-mr",
+      "description": "This course introduces cloud computing concepts. Topics include cloud fundamentals, infrastructure, architecture, deployment models, security, compute services, storage services, network services, finance.",
+      "difficulty": 2.5,
+      "difficultyReason": "Mostly conceptual: services and models, with little heavy maths or code."
+    },
+    "ITCS 223": {
+      "title": "Computer Architecture",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "MR",
+      "prereqs": [
+        "ITCS 214"
+      ],
+      "majorGpa": true,
+      "category": "core-mr",
+      "description": "This course introduces the basics of computer architecture. Topics include data representation, basics of digital logic, basics of assembly language, computer performance evaluation, data path and control unit, non-pipelined and pipelined processor design, main memory hierarchy, assembly language programming.",
+      "difficulty": 3.5,
+      "difficultyReason": "Assembly programming and pipelining make you think at the hardware level."
+    },
+    "ITCS 285": {
+      "title": "Database Management Systems",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "MR",
+      "prereqs": [
+        "ITCS 214"
+      ],
+      "majorGpa": true,
+      "category": "core-mr",
+      "description": "This course exposes the fundamental concepts of database management systems. Topics include information management concepts, database architecture and data independence, conceptual models, relational and object oriented data models, query mechanisms, database recovery, security, integrity, backup, transaction processing, indexing.",
+      "difficulty": 3,
+      "difficultyReason": "SQL and ER modelling are approachable; normalization and transactions take care."
+    },
+    "ENGL 219": {
+      "title": "Technical Report Writing",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "CR",
+      "prereqs": [
+        "ENGL 157"
+      ],
+      "majorGpa": false,
+      "category": "core-cr",
+      "description": "This course deals with professional and technical writing. It looks at the theoretical and practical aspects of technical report writing. It also teaches the vocabulary and language structures typically found in report writing with a view to producing a full-length formal research report.",
+      "difficulty": 2.5,
+      "difficultyReason": "Building toward a full-length formal research report; steady but not hard."
+    },
+    "MATHS 211": {
+      "title": "Linear Algebra",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "MSR",
+      "prereqs": [
+        "MATHS 101"
+      ],
+      "majorGpa": false,
+      "category": "core-msr",
+      "description": "Fields. Vector spaces. Linear dependence and independence. Bases. Dimensions. Subspaces. Quotient spaces. Linear transformations. Connection with matrices. Change of bases. Eigen-values. Characteristic polynomial. Minimal polynomial. Canonical forms in simple cases. Real and complex inner-product spaces. Orthonormal bases. Orthogonal and unitary matrices.",
+      "difficulty": 4,
+      "difficultyReason": "Abstract and proof-oriented (vector spaces, canonical forms), not just matrix arithmetic.",
+      "topics": [
+        "Vector spaces",
+        "Linear independence",
+        "Bases & dimension",
+        "Subspaces",
+        "Linear transformations",
+        "Change of basis",
+        "Eigenvalues",
+        "Canonical forms",
+        "Inner-product spaces",
+        "Orthogonal & unitary matrices"
+      ]
+    },
+    "ITCS 347": {
+      "title": "Analysis and Design of Algorithms",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "MR",
+      "prereqs": [
+        "ITCS 214",
+        "ITCS 258"
+      ],
+      "majorGpa": true,
+      "category": "core-mr",
+      "description": "This course covers techniques used to design and analyze algorithms. Topics include time and space complexity analysis of recursive and non-recursive algorithms, brute force, divide-and-conquer, greedy, heaps, and dynamic programming design methods and their applications to real world problems.",
+      "difficulty": 4.5,
+      "difficultyReason": "One of the hardest in the major: complexity proofs and dynamic programming take a lot of practice."
+    },
+    "ITCS 316": {
+      "title": "Human-Computer Interaction",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "MR",
+      "prereqs": [
+        "ITCS 214"
+      ],
+      "majorGpa": true,
+      "category": "core-mr",
+      "description": "This course covers techniques used to analyze and design Human-Computer Interaction (HCI) systems. Topics include user interface design methods, social interactions, interface evaluation, human capabilities, interface technology, GUI programming concepts.",
+      "difficulty": 2.5,
+      "difficultyReason": "Design thinking and evaluation; project-driven rather than technically heavy."
+    },
+    "ITCS 333": {
+      "title": "Internet Software Development",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "MR",
+      "prereqs": [
+        "ITCS 285"
+      ],
+      "majorGpa": true,
+      "category": "core-mr",
+      "description": "This course exposes the key technologies underlying the World-Wide Web and the principles and tools that are used to develop dynamic web applications. Topics include web design technologies (HTML, CSS style sheets), server-side programming, web server processing, database access, event-driven programming.",
+      "difficulty": 3,
+      "difficultyReason": "Front end plus server side; the project workload is the main challenge."
+    },
+    "ITSE 389": {
+      "title": "Software Engineering I",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "MR",
+      "prereqs": [
+        "ITCS 285"
+      ],
+      "majorGpa": true,
+      "category": "core-mr",
+      "description": "This course covers software engineering concepts, principles, and techniques of system analysis, design, and management. Topics include SDLC, requirements elicitation, software functional and non-functional requirements, scope and time management, risk analysis, object-oriented methodology, teams project.",
+      "difficulty": 3,
+      "difficultyReason": "Documentation-heavy team project; coordinating the team is the hard part."
+    },
+    "ITCS 396": {
+      "title": "Professional Issues and Ethics",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "MR",
+      "prereqs": [
+        "ENGL 219"
+      ],
+      "majorGpa": true,
+      "category": "core-mr",
+      "description": "This course introduces research methodology, professional and legal issues related to IT. Topics include research types and methodology, technical report writing and presentation, ethical theories, privacy, intellectual property rights, legal IT issues and regulations, professional societies and code of conduct, global impact of IT and globalization.",
+      "difficulty": 2,
+      "difficultyReason": "Reading, discussion and a research report; light on technical content."
+    },
+    "ITCS 317": {
+      "title": "Formal Languages and Automata",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "MR",
+      "prereqs": [
+        "ITCS 214",
+        "ITCS 258"
+      ],
+      "majorGpa": true,
+      "category": "core-mr",
+      "description": "This course introduces formal languages and their relationship with automata and grammars including their relationship to programming languages. Topics include finite-state machines, regular expressions, context-free grammars, Turing machines, the classes P and NP, NP-complete and NP-hard problems, the halting problem, abstract syntax trees.",
+      "difficulty": 4.5,
+      "difficultyReason": "Pure theory: automata, grammars, Turing machines, P vs NP. Very abstract and proof-heavy."
+    },
+    "ITCS 325": {
+      "title": "Operating Systems",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "MR",
+      "prereqs": [
+        "ITCS 223"
+      ],
+      "majorGpa": true,
+      "category": "core-mr",
+      "description": "This course presents fundamental concepts and practices to design and implement modern computer operating systems. Topics include functions and types of operating systems, operating system structure, process and thread management, process coordination, memory management and virtual memory, file system and I/O device management, protection and security.",
+      "difficulty": 4,
+      "difficultyReason": "Concurrency, scheduling and memory management: dense material with tricky exam problems."
+    },
+    "ITCS 303": {
+      "title": "Cryptography and Computer Security",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "MR",
+      "prereqs": [
+        "ITCS 258",
+        "ITNE 233"
+      ],
+      "majorGpa": true,
+      "category": "core-mr",
+      "description": "This course introduces fundamentals of computer security and cryptography. Topics include network security, cryptography, symmetric encryption methods, authentication and authorization mechanisms, public key infrastructure, web security and cryptographic protocols, threats, malicious software, defense mechanisms and countermeasures.",
+      "difficulty": 4,
+      "difficultyReason": "The number theory behind ciphers plus a wide range of security topics."
+    },
+    "HIST 122": {
+      "title": "Modern History of Bahrain and Citizenship",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "UR",
+      "prereqs": [],
+      "majorGpa": false,
+      "category": "core-ur",
+      "description": "Spatial identity of Bahrain; history of Bahrain until the 18th century; the roots of national identity since the 18th century; the modern state and constitutional life; the Arabic and Islamic dimensions of Bahrain’s identity; core values of society and citizenship rights; duties, responsibilities and community participation; economic change and development; Bahrain’s Gulf, Arab and international relations.",
+      "difficulty": 1.5,
+      "difficultyReason": "Reading-based civic history; light load.",
+      "topics": [
+        "National identity",
+        "Constitutional life",
+        "Citizenship rights & duties",
+        "Economic development",
+        "Regional & international relations"
+      ]
+    },
+    "ITCS 355": {
+      "title": "Machine Learning",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "MR",
+      "prereqs": [
+        "ITCS 214",
+        "STAT 273"
+      ],
+      "majorGpa": true,
+      "category": "core-mr",
+      "description": "This course covers concepts and methods of machine learning. Topics include supervised, unsupervised, generative, and reinforcement learning, model representation, cost functions, gradient descent, linear regression, logistic regression, multiclass classification, overfitting/underfitting, regularization, neural networks, ML algorithm evaluation, deep learning, SVMs, ML real world applications.",
+      "difficulty": 4,
+      "difficultyReason": "Maths-heavy (gradients, probability, linear algebra) plus coding models."
+    },
+    "ITSE 489": {
+      "title": "Software Engineering II",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "MR",
+      "prereqs": [
+        "ITSE 389"
+      ],
+      "majorGpa": true,
+      "category": "core-mr",
+      "description": "This course extends the principles and techniques of software engineering I. Topics include software construction, testing, continuous integration and deployment, software maintenance, related operational aspects, software engineering tools, team project.",
+      "difficulty": 3.5,
+      "difficultyReason": "Building and shipping a real team project with testing and CI/CD."
+    },
+    "ITCS 483": {
+      "title": "Industrial Training",
+      "lec": 0,
+      "prac": 6,
+      "credits": 3,
+      "type": "TR",
+      "prereqs": [
+        "85CR"
+      ],
+      "majorGpa": true,
+      "category": "core-tr",
+      "description": "This course provides the students an opportunity to get hands on experience of working in IT industry.",
+      "difficulty": 2,
+      "difficultyReason": "Full-time placement; demanding hours but graded mostly on the report and the supervisor’s evaluation.",
+      "topics": [
+        "Workplace placement",
+        "Supervisor evaluation",
+        "Training report"
+      ]
+    },
+    "ITCS 428": {
+      "title": "Artificial Intelligence",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "MR",
+      "prereqs": [
+        "ITCS 347"
+      ],
+      "majorGpa": true,
+      "category": "core-mr",
+      "description": "This course covers analysis and design concepts of artificial intelligence. Topics include problem solving methods, searching techniques, heuristic search, game playing, knowledge representations, expert systems, fuzzy logic, bayesian belief networks, hidden markov model, natural languages processing, intelligent agents.",
+      "difficulty": 3.5,
+      "difficultyReason": "Search, logic and probabilistic reasoning; broad, with some maths."
+    },
+    "ITCS 433": {
+      "title": "Design of Programming Languages",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "MR",
+      "prereqs": [
+        "ITCS 317"
+      ],
+      "majorGpa": true,
+      "category": "core-mr",
+      "description": "This course introduces major concepts of programming languages design. Topics include programming paradigms, features and specifications of programming languages, language syntax and semantics, bindings, design and implementation of language data structures and control structures.",
+      "difficulty": 3.5,
+      "difficultyReason": "Paradigms, syntax and semantics; builds directly on Automata."
+    },
+    "ITCS 498": {
+      "title": "Senior Project",
+      "lec": 0,
+      "prac": 9,
+      "credits": 3,
+      "type": "MR",
+      "prereqs": [
+        "ENGL 219",
+        "85CR"
+      ],
+      "majorGpa": true,
+      "category": "core-mr",
+      "description": "This course allows the student to use computer science related knowledge, techniques and skills to design and develop a complete application or solve IT related problems.",
+      "difficulty": 4,
+      "difficultyReason": "A self-directed capstone: scoping, building and presenting a full system. Hard mainly because of time management.",
+      "topics": [
+        "Problem definition",
+        "Requirements & design",
+        "Implementation",
+        "Testing",
+        "Final report & presentation"
+      ],
+      "tip": "Start choosing a topic during Semester 6. A good senior project usually builds on an elective track you enjoy (AI, cloud, security, web or mobile), so picking electives 1 and 2 with your project in mind pays off."
+    },
+    "HRLC 107": {
+      "title": "Human Rights",
+      "lec": 2,
+      "prac": 0,
+      "credits": 2,
+      "type": "UR",
+      "prereqs": [],
+      "majorGpa": false,
+      "category": "core-ur",
+      "description": "This course deals with the principles of human rights in terms of the definition of human rights, scope, sources with a focus on the International Bill of Human Rights; the Charter of the United Nations; the Universal Declaration of Human Rights; the International Covenant on Economic, Social and Cultural Rights; the Convention against Torture; mechanisms and the constitutional protection of rights and public freedoms in the Kingdom of Bahrain.",
+      "difficulty": 1.5,
+      "difficultyReason": "Two credits of reading on charters and conventions; light.",
+      "topics": [
+        "International Bill of Human Rights",
+        "UN Charter",
+        "UDHR",
+        "ICESCR",
+        "Constitutional protection in Bahrain"
+      ]
+    },
+    "ITCS 441": {
+      "title": "Parallel and Distributed Computing",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "MR",
+      "prereqs": [
+        "ITCS 325"
+      ],
+      "majorGpa": true,
+      "category": "core-mr",
+      "description": "This course covers theory of parallelism and distributed computing. Topics include parallelism, communication, coordination, sequential and parallel processing, parallel and scalable architecture, parallel decomposition, multiple simultaneous computations, parallel computer models, parallel and concurrent programming, distributed applications using map reduce.",
+      "difficulty": 4,
+      "difficultyReason": "Concurrency is hard to reason about, and the programming assignments are tough to debug."
+    },
+    "ITCS 400": {
+      "title": "IT-Based Entrepreneurship",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "ME",
+      "prereqs": [
+        "ITCS 396"
+      ],
+      "majorGpa": true,
+      "category": "me-se",
+      "description": "This course covers IT-based entrepreneurship concepts, innovation and best practices. Topics include study of entrepreneurship, opportunity analysis, feasibility analysis, intellectual property, market research, accounting, financial management, sources of funding, business models, teamwork, business planning.",
+      "difficulty": 2.5,
+      "difficultyReason": "Business-plan oriented; project and presentation based."
+    },
+    "ITCS 416": {
+      "title": "Advanced Operating Systems",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "ME",
+      "prereqs": [
+        "ITCS 325"
+      ],
+      "majorGpa": true,
+      "category": "me-sys",
+      "description": "This course discusses advanced topics in design and implementation of modern operating systems. Topics include virtual machines, real-time and embedded systems, distributed operating, file systems, fault tolerance, performance evaluation.",
+      "difficulty": 4,
+      "difficultyReason": "Goes beyond OS fundamentals into VMs, real-time and distributed OS."
+    },
+    "ITCS 437": {
+      "title": "Computer Graphics",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "ME",
+      "prereqs": [
+        "ITCS 214",
+        "MATHS 211"
+      ],
+      "majorGpa": true,
+      "category": "me-sys",
+      "description": "This course covers theories and applications of the computer graphics. Topics include 2-D and 3-D modelling and transformations, viewing transformations, projections, clipping, vectors lines and planes, rendering techniques, graphical software packages and graphics systems.",
+      "difficulty": 4,
+      "difficultyReason": "Linear-algebra-heavy transformations plus rendering code."
+    },
+    "ITCS 443": {
+      "title": "Optimization Techniques",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "ME",
+      "prereqs": [
+        "ITCS 214",
+        "MATHS 211"
+      ],
+      "majorGpa": true,
+      "category": "me-sys",
+      "description": "This course introduces optimization techniques and their applications to real life problems. Topics include linear programming, network flow optimization, genetic algorithms, dynamic programming, branch and bound.",
+      "difficulty": 3.5,
+      "difficultyReason": "Linear programming and optimization algorithms; a lot of maths."
+    },
+    "ITCS 444": {
+      "title": "Mobile Application Development",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "ME",
+      "prereqs": [
+        "ITCS 333"
+      ],
+      "majorGpa": true,
+      "category": "me-web",
+      "description": "This course covers key technologies underlying mobile application development. Topics include mobile platforms, GUI design, mobile programming, web services processing, database access, event-driven programming.",
+      "difficulty": 3,
+      "difficultyReason": "Very practical; a polished app project is the main workload."
+    },
+    "ITCS 449": {
+      "title": "Computer Vision",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "ME",
+      "prereqs": [
+        "ITCS 347",
+        "STAT 273"
+      ],
+      "majorGpa": true,
+      "category": "me-ai",
+      "description": "This course introduces concepts and applications of computer vision. Topics include image processing, boundary detection, segmentation and clustering, feature detection, motion estimation and tracking, probabilistic and statistical methods for detection and classification, multiple view geometry, object and scene recognition.",
+      "difficulty": 4.5,
+      "difficultyReason": "Image maths, geometry and probabilistic methods; demanding but rewarding."
+    },
+    "ITCS 453": {
+      "title": "Multimedia and Hypermedia Systems",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "ME",
+      "prereqs": [
+        "ITCS 214"
+      ],
+      "majorGpa": true,
+      "category": "me-web",
+      "description": "This course covers techniques used to design multimedia systems using conceptual frameworks and multimedia authoring tools. Topics include multimedia system elements, ethical and legal issues in using and creating multimedia contents, create and manipulate information using multimedia presentation concepts.",
+      "difficulty": 2.5,
+      "difficultyReason": "Creative and tool-based with moderate technical depth."
+    },
+    "ITCS 455": {
+      "title": "Semantic Web",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "ME",
+      "prereqs": [
+        "ITCS 333"
+      ],
+      "majorGpa": true,
+      "category": "me-web",
+      "description": "This course covers core concepts of semantic Web. Topics include semantic Web technology, XML, XML document models, RDF models, schema, metadata processing, web ontology, web services.",
+      "difficulty": 3,
+      "difficultyReason": "XML/RDF and ontologies; conceptually unusual but not maths-heavy."
+    },
+    "ITCS 457": {
+      "title": "Data Mining",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "ME",
+      "prereqs": [
+        "ITCS 285",
+        "ITCS 347"
+      ],
+      "majorGpa": true,
+      "category": "me-ai",
+      "description": "This course introduces concepts and techniques of data mining and knowledge discovery. Topics include analysis of large data sets, algorithms and techniques for association rule mining, clustering, classification and prediction, outlier detection.",
+      "difficulty": 3.5,
+      "difficultyReason": "Algorithmic pattern discovery on real datasets."
+    },
+    "ITCS 458": {
+      "title": "Big Data Analytics",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "ME",
+      "prereqs": [
+        "ITCS 258"
+      ],
+      "majorGpa": true,
+      "category": "me-ai",
+      "description": "This course covers concepts, techniques and tools needed to deal with various aspects of data science practice. Topics include data collection, cleansing, mangling, and integration, exploratory data analysis, predictive modelling, descriptive modelling, data product creation, machine learning algorithms, evaluation, clustering, classification, recommendation, visualization of large data sets, effective communication, real-life projects using current data science tools.",
+      "difficulty": 3.5,
+      "difficultyReason": "End-to-end data science with real tools; project-heavy."
+    },
+    "ITCS 461": {
+      "title": "Advanced Database Management Systems",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "ME",
+      "prereqs": [
+        "ITCS 285"
+      ],
+      "majorGpa": true,
+      "category": "me-db",
+      "description": "This course covers advanced topics of database management systems. Topics include query processing and query optimization, concurrency control, active, temporal, and multimedia databases, distributed databases and client-server architecture, data warehouse, data mining, emerging database technologies.",
+      "difficulty": 3.5,
+      "difficultyReason": "Query optimization and concurrency go deep into DB internals."
+    },
+    "ITCS 464": {
+      "title": "Information Retrieval",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "ME",
+      "prereqs": [
+        "ITCS 333"
+      ],
+      "majorGpa": true,
+      "category": "me-ai",
+      "description": "This course is an introduction to information retrieval systems. Topics include standard concepts in information retrieval (such as documents, queries, collections, and relevance), theoretical and practical aspects of information retrieval systems, recent advances in information retrieval, web retrieval systems.",
+      "difficulty": 3,
+      "difficultyReason": "How search engines work; moderate maths (ranking models)."
+    },
+    "ITCS 465": {
+      "title": "Numerical Computations",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "ME",
+      "prereqs": [
+        "ITCS 258",
+        "MATHS 211"
+      ],
+      "majorGpa": true,
+      "category": "me-sys",
+      "description": "This course covers principles of numerical computation and its application to engineering and scientific problems. Topics include floating-point, round-off analysis, solution of linear and nonlinear equations, least squares curve fitting, interpolation and extrapolation, finite differences and polynomial approximations, finite integration.",
+      "difficulty": 3.5,
+      "difficultyReason": "Numerical methods with error analysis; maths-heavy."
+    },
+    "ITCS 484": {
+      "title": "Selected Topics in Computer Science I",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "ME",
+      "prereqs": [
+        "DEPT"
+      ],
+      "majorGpa": true,
+      "category": "me-topics",
+      "description": "This course covers advanced topics from various areas of computer science not covered in CS curriculum.",
+      "difficulty": 3,
+      "difficultyReason": "Depends on the topic offered that term."
+    },
+    "ITCS 485": {
+      "title": "Selected Topics in Computer Science II",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "ME",
+      "prereqs": [
+        "DEPT"
+      ],
+      "majorGpa": true,
+      "category": "me-topics",
+      "description": "This course covers advanced topics from various areas of computer science not covered in CS curriculum.",
+      "difficulty": 3,
+      "difficultyReason": "Depends on the topic offered that term."
+    },
+    "ITCS 496": {
+      "title": "Physical Implementation of DBMS",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "ME",
+      "prereqs": [
+        "ITCS 285"
+      ],
+      "majorGpa": true,
+      "category": "me-db",
+      "description": "This course covers practical aspects of implementation of computerized database systems. Topics include SQL programming, writing programs to interrogate databases, designing and programming, triggers, GUI forms and reports, module development and integration, testing, deployment.",
+      "difficulty": 3,
+      "difficultyReason": "Hands-on SQL programming, triggers and forms."
+    },
+    "ITSE 403": {
+      "title": "Software Testing and Quality Assurance",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "ME",
+      "prereqs": [
+        "ITSE 389"
+      ],
+      "majorGpa": true,
+      "category": "me-se",
+      "description": "This course covers software testing and quality assurance techniques and current practices. Topics include software quality concepts, review techniques, software quality assurance and quality metrics and measurements, software testing types and strategies for conventional, object-oriented and web apps, testing tools and standards.",
+      "difficulty": 2.5,
+      "difficultyReason": "Process and techniques; practical rather than theoretical."
+    },
+    "ITSE 406": {
+      "title": "Software Project Management",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "ME",
+      "prereqs": [
+        "ITSE 389"
+      ],
+      "majorGpa": true,
+      "category": "me-se",
+      "description": "This course covers the fundamental concepts, techniques, and tools for project planning and tracking. Topics include requirements management, work breakdown and task scheduling, resource allocation, time, effort, and cost estimation, risk management and metrics, project tracking metrics and techniques, software configuration management.",
+      "difficulty": 2.5,
+      "difficultyReason": "Planning, estimation and risk; useful and manageable."
+    },
+    "ITSE 476": {
+      "title": "Free and Open Source Software Development",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "ME",
+      "prereqs": [
+        "ITSE 389"
+      ],
+      "majorGpa": true,
+      "category": "me-se",
+      "description": "The course covers all aspects related to free and open-source systems. Topics include technical infrastructure of open-source systems and environments, social and political infrastructure, economics of open-source systems, communication in open-source systems, packaging, releasing, daily development, legal aspects related to open source.",
+      "difficulty": 2.5,
+      "difficultyReason": "Open-source culture plus contributing to real projects."
+    },
+    "ITCC 434": {
+      "title": "Cloud Operations",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "ME",
+      "prereqs": [
+        "ITCC 240",
+        "ITNE 233",
+        "ITCS 325"
+      ],
+      "majorGpa": true,
+      "category": "me-cloud",
+      "description": "This course covers in-depth knowledge in the field of cloud operations. Topics include cloud administrations, system and network troubleshooting, system deployment in the cloud, cloud infrastructure deployment, monitoring and configuration.",
+      "difficulty": 3,
+      "difficultyReason": "Hands-on admin and troubleshooting in the cloud."
+    },
+    "ITCC 441": {
+      "title": "Cloud Computing Architecture",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "ME",
+      "prereqs": [
+        "ITCC 240",
+        "ITNE 233"
+      ],
+      "majorGpa": true,
+      "category": "me-cloud",
+      "description": "This course provides technical and management skills to effectively design, operate, and maintain cloud computing systems. Topics include transforming an organization’s infrastructure to the cloud, load balancing, high performance computing, secure architecture, well designed infrastructures, highly available, scalable, reliable, fault tolerant cloud infrastructure.",
+      "difficulty": 3.5,
+      "difficultyReason": "Designing scalable, fault-tolerant infrastructure takes systems thinking."
+    },
+    "ITCC 442": {
+      "title": "Cloud Security",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "ME",
+      "prereqs": [
+        "ITCS 303"
+      ],
+      "majorGpa": true,
+      "category": "me-cloud",
+      "description": "This course covers in-depth knowledge in the field of cloud security. Topics include cloud security basics, security of the cloud, security in the cloud, security services, securing the services, authentication, access control, compliance, incident management & troubleshooting.",
+      "difficulty": 3.5,
+      "difficultyReason": "Security concepts applied to cloud services and compliance."
+    },
+    "ITCC 446": {
+      "title": "Cloud Development",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "ME",
+      "prereqs": [
+        "ITCC 240",
+        "ITCS 285"
+      ],
+      "majorGpa": true,
+      "category": "me-cloud",
+      "description": "This course provides technical knowledge in development of applications using cloud technologies. Topics include development in a cloud environment, cloud programming SDKs and IDEs, programmatic configuration security and identification, object storage, scalable applications using caching and content delivery networks, containers, non-relational databases, message queues and notifications.",
+      "difficulty": 3.5,
+      "difficultyReason": "Building cloud-native apps with SDKs, containers and queues."
+    },
+    "ITCY 410": {
+      "title": "Digital Forensics",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "ME",
+      "prereqs": [
+        "ITCS 303"
+      ],
+      "majorGpa": true,
+      "category": "me-cyber",
+      "description": "This course introduces the fundamental concepts of digital forensics. Topics include principles and techniques for digital forensics investigation, computer forensics tools, core forensics procedures for admissibility of evidence, legal and ethical implications, forensic investigation on different file systems, forensics reports.",
+      "difficulty": 3,
+      "difficultyReason": "Procedural and lab-based; careful reporting matters."
+    },
+    "ITCY 420": {
+      "title": "Secure Coding",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "ME",
+      "prereqs": [
+        "ITCS 303",
+        "ITSE 389"
+      ],
+      "majorGpa": true,
+      "category": "me-cyber",
+      "description": "This course explains the principles and practices for secure computing and writing secure software. Topics include code vulnerabilities, static code analysis, error handling, secure coding practices, secure I/O, race conditions and mediation, handling buffer overflow, handling vulnerabilities in web and database programming.",
+      "difficulty": 3.5,
+      "difficultyReason": "Finding and fixing vulnerabilities requires low-level understanding."
+    },
+    "ITCY 481": {
+      "title": "Ethical Hacking",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "ME",
+      "prereqs": [
+        "ITCS 303",
+        "ITCS 333"
+      ],
+      "majorGpa": true,
+      "category": "me-cyber",
+      "description": "Practice and methodology of ethical hackers are identified to provide the learners with an understanding of networks threats and possible attacks, ability to plan and apply penetration test, distinguish recommended countermeasures, and compose a penetration test report.",
+      "difficulty": 3.5,
+      "difficultyReason": "Penetration testing labs; fun but technically demanding.",
+      "topics": [
+        "Network threats",
+        "Attack techniques",
+        "Penetration testing",
+        "Countermeasures",
+        "Pen-test reporting"
+      ]
+    },
+    "ITTS 401": {
+      "title": "IT Technical Selected Topics I",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "ME",
+      "prereqs": [
+        "DEPT"
+      ],
+      "majorGpa": true,
+      "category": "me-topics",
+      "description": "This course covers advanced technical topics from various areas of information technology not covered in the curriculum.",
+      "difficulty": 3,
+      "difficultyReason": "Depends on the topic offered that term."
+    },
+    "ITTS 402": {
+      "title": "IT Technical Selected Topics II",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "ME",
+      "prereqs": [
+        "DEPT"
+      ],
+      "majorGpa": true,
+      "category": "me-topics",
+      "description": "This course covers advanced technical topics from various areas of information technology not covered in the curriculum.",
+      "difficulty": 3,
+      "difficultyReason": "Depends on the topic offered that term."
+    },
+    "ITTS 403": {
+      "title": "Cooperative Learning",
+      "lec": 0,
+      "prac": 12,
+      "credits": 6,
+      "type": "ME",
+      "prereqs": [
+        "DEPT",
+        "ITCS 498*"
+      ],
+      "majorGpa": true,
+      "category": "me-topics",
+      "description": "This course gives students the opportunity to work full time in a relevant industrial establishment for one academic semester: a structured job experience and a realistic capstone project using knowledge and skills from prior courses, incorporating IT standards and realistic constraints (economic, ethical, social, political, environmental, health and safety, manufacturability, sustainability). Students submit a written report on the work experience, a report on the project design, and often a working prototype.",
+      "difficulty": 3,
+      "difficultyReason": "A full-time semester in industry with a capstone-style project; intense, and counts for 6 credits.",
+      "topics": [
+        "Full-time industry placement",
+        "Capstone project",
+        "IT standards",
+        "Realistic constraints",
+        "Reports & prototype"
+      ],
+      "coreq": "ITCS 498"
+    },
+    "PHYCS 102": {
+      "title": "General Physics II (Electromagnetism)",
+      "lec": 3,
+      "prac": 3,
+      "credits": 4,
+      "type": "GSE",
+      "prereqs": [
+        "PHYCS 101"
+      ],
+      "majorGpa": false,
+      "category": "gse-sci",
+      "description": "Electric charges and fields; Coulomb’s and Gauss’s laws; electric potential; capacitors and dielectrics; direct current circuits; Kirchhoff’s rules; magnetic field and flux; Ampère’s law; induced emf; Lenz’s law; mutual and self inductance; AC circuits; RLC circuit.",
+      "difficulty": 3.5,
+      "difficultyReason": "Fields, circuits and induction: more abstract than mechanics, with labs.",
+      "topics": [
+        "Electric fields",
+        "Coulomb & Gauss",
+        "Electric potential",
+        "Capacitors",
+        "DC circuits & Kirchhoff",
+        "Magnetic fields",
+        "Ampère’s law",
+        "Induction & Lenz",
+        "AC & RLC circuits"
+      ],
+      "group": "sci"
+    },
+    "CHEMY 101": {
+      "title": "General Chemistry I",
+      "lec": 3,
+      "prac": 3,
+      "credits": 4,
+      "type": "GSE",
+      "prereqs": [],
+      "majorGpa": false,
+      "category": "gse-sci",
+      "description": "Short summary (not in the programme booklet): atomic structure, periodic trends, chemical bonding, stoichiometry, gases, thermochemistry and solutions, with a laboratory component. Credit hours can vary, so confirm with the department.",
+      "difficulty": 3,
+      "difficultyReason": "Memorization plus stoichiometry problems, with labs.",
+      "group": "sci",
+      "brief": true
+    },
+    "BIOLS 102": {
+      "title": "General Biology I",
+      "lec": 3,
+      "prac": 3,
+      "credits": 4,
+      "type": "GSE",
+      "prereqs": [],
+      "majorGpa": false,
+      "category": "gse-sci",
+      "description": "Short summary (not in the programme booklet): cell structure and function, biomolecules, metabolism, genetics basics and evolution, with a laboratory component. Credit hours can vary, so confirm with the department.",
+      "difficulty": 2.5,
+      "difficultyReason": "Mostly memorization-based science with labs.",
+      "group": "sci",
+      "brief": true
+    },
+    "ACC 112": {
+      "title": "Financial Accounting",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "GSE",
+      "prereqs": [],
+      "majorGpa": false,
+      "category": "gse-bus",
+      "description": "Short summary (not in the programme booklet): The accounting cycle, journal entries, adjusting entries and preparing financial statements (income statement, balance sheet, cash flows).",
+      "difficulty": 2.5,
+      "difficultyReason": "Procedural; practice the accounting cycle and it clicks.",
+      "group": "bus",
+      "brief": true
+    },
+    "MGT 230": {
+      "title": "Organization and Management",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "GSE",
+      "prereqs": [],
+      "majorGpa": false,
+      "category": "gse-bus",
+      "description": "Short summary (not in the programme booklet): The management functions of planning, organizing, leading and controlling, organizational structure and decision making.",
+      "difficulty": 2,
+      "difficultyReason": "Conceptual management theory; light.",
+      "group": "bus",
+      "brief": true
+    },
+    "MKT 261": {
+      "title": "Marketing Management",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "GSE",
+      "prereqs": [],
+      "majorGpa": false,
+      "category": "gse-bus",
+      "description": "Short summary (not in the programme booklet): Marketing concepts, the marketing mix (4Ps), segmentation, targeting and positioning, consumer behaviour and marketing strategy.",
+      "difficulty": 2,
+      "difficultyReason": "Concept-driven with case studies; manageable.",
+      "group": "bus",
+      "brief": true
+    },
+    "ECON 140": {
+      "title": "Microeconomics",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "GSE",
+      "prereqs": [],
+      "majorGpa": false,
+      "category": "gse-bus",
+      "description": "Short summary (not in the programme booklet): Supply and demand, elasticity, consumer and producer theory, costs and market structures (competition, monopoly, oligopoly).",
+      "difficulty": 2.5,
+      "difficultyReason": "Graphs and models; some light maths.",
+      "group": "bus",
+      "brief": true
+    },
+    "ARAB 141": {
+      "title": "Modern Arabic Literature",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "GSE",
+      "prereqs": [],
+      "majorGpa": false,
+      "category": "gse-hum",
+      "description": "Short summary (not in the programme booklet): Modern Arabic prose, poetry and literary movements.",
+      "difficulty": 2,
+      "difficultyReason": "Reading and discussion; generally light.",
+      "group": "hum",
+      "brief": true
+    },
+    "ARAB 242": {
+      "title": "Arabic Poetry in the Renaissance Period",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "GSE",
+      "prereqs": [],
+      "majorGpa": false,
+      "category": "gse-hum",
+      "description": "Short summary (not in the programme booklet): Arabic poetry of the Nahda (renaissance) era and its major poets.",
+      "difficulty": 2,
+      "difficultyReason": "Reading and discussion; generally light.",
+      "group": "hum",
+      "brief": true
+    },
+    "ART 133": {
+      "title": "Fundamentals of Music and Its Appreciation",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "GSE",
+      "prereqs": [],
+      "majorGpa": false,
+      "category": "gse-hum",
+      "description": "Short summary (not in the programme booklet): Basic music theory and listening skills across musical traditions.",
+      "difficulty": 2,
+      "difficultyReason": "Reading and discussion; generally light.",
+      "group": "hum",
+      "brief": true
+    },
+    "ART 141": {
+      "title": "Drawing and Painting",
+      "lec": 2,
+      "prac": 1,
+      "credits": 3,
+      "type": "GSE",
+      "prereqs": [],
+      "majorGpa": false,
+      "category": "gse-hum",
+      "description": "Short summary (not in the programme booklet): Studio practice in drawing and painting fundamentals.",
+      "difficulty": 2,
+      "difficultyReason": "Reading and discussion; generally light.",
+      "group": "hum",
+      "brief": true
+    },
+    "ART 221": {
+      "title": "Traditional Music of Bahrain and Its Application",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "GSE",
+      "prereqs": [],
+      "majorGpa": false,
+      "category": "gse-hum",
+      "description": "Short summary (not in the programme booklet): Bahrain’s musical heritage, forms and performance practice.",
+      "difficulty": 2,
+      "difficultyReason": "Reading and discussion; generally light.",
+      "group": "hum",
+      "brief": true
+    },
+    "CHL 101": {
+      "title": "Introduction to Chinese Language",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "GSE",
+      "prereqs": [],
+      "majorGpa": false,
+      "category": "gse-hum",
+      "description": "Short summary (not in the programme booklet): Beginner Mandarin: pronunciation, characters and everyday phrases.",
+      "difficulty": 2.5,
+      "difficultyReason": "New language from zero; regular vocabulary work matters.",
+      "group": "hum",
+      "brief": true
+    },
+    "EDAR 126": {
+      "title": "Playing on Piano and Organ 1",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "GSE",
+      "prereqs": [],
+      "majorGpa": false,
+      "category": "gse-hum",
+      "description": "Short summary (not in the programme booklet): Beginner keyboard technique and reading simple scores.",
+      "difficulty": 2,
+      "difficultyReason": "Reading and discussion; generally light.",
+      "group": "hum",
+      "brief": true
+    },
+    "EDPS 144": {
+      "title": "Psychology of Learning and Memory",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "GSE",
+      "prereqs": [],
+      "majorGpa": false,
+      "category": "gse-hum",
+      "description": "Short summary (not in the programme booklet): How people learn, remember and forget, and what that means for study habits.",
+      "difficulty": 2,
+      "difficultyReason": "Reading and discussion; generally light.",
+      "group": "hum",
+      "brief": true
+    },
+    "ENGL 130": {
+      "title": "Introduction to Literature",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "GSE",
+      "prereqs": [],
+      "majorGpa": false,
+      "category": "gse-hum",
+      "description": "Short summary (not in the programme booklet): Reading and analysing fiction, poetry and drama in English.",
+      "difficulty": 2,
+      "difficultyReason": "Reading and discussion; generally light.",
+      "group": "hum",
+      "brief": true
+    },
+    "FREN 141": {
+      "title": "French I",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "GSE",
+      "prereqs": [],
+      "majorGpa": false,
+      "category": "gse-hum",
+      "description": "Short summary (not in the programme booklet): Beginner French: grammar, vocabulary and conversation.",
+      "difficulty": 2.5,
+      "difficultyReason": "New language from zero; regular vocabulary work matters.",
+      "group": "hum",
+      "brief": true
+    },
+    "GERM 101": {
+      "title": "Introduction to German",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "GSE",
+      "prereqs": [],
+      "majorGpa": false,
+      "category": "gse-hum",
+      "description": "Short summary (not in the programme booklet): Beginner German: grammar, vocabulary and conversation.",
+      "difficulty": 2.5,
+      "difficultyReason": "New language from zero; regular vocabulary work matters.",
+      "group": "hum",
+      "brief": true
+    },
+    "HISTO 212": {
+      "title": "Contemporary History of the Arab World",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "GSE",
+      "prereqs": [],
+      "majorGpa": false,
+      "category": "gse-hum",
+      "description": "Short summary (not in the programme booklet): Political and social history of the Arab world in the modern era.",
+      "difficulty": 2,
+      "difficultyReason": "Reading and discussion; generally light.",
+      "group": "hum",
+      "brief": true
+    },
+    "HISTO 281": {
+      "title": "Landmarks of Islamic Civilisation",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "GSE",
+      "prereqs": [],
+      "majorGpa": false,
+      "category": "gse-hum",
+      "description": "Short summary (not in the programme booklet): Key achievements of Islamic civilisation in science, art and governance.",
+      "difficulty": 2,
+      "difficultyReason": "Reading and discussion; generally light.",
+      "group": "hum",
+      "brief": true
+    },
+    "ISLM 114": {
+      "title": "Quranic Sciences",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "GSE",
+      "prereqs": [],
+      "majorGpa": false,
+      "category": "gse-hum",
+      "description": "Short summary (not in the programme booklet): Revelation, compilation and interpretation of the Quran.",
+      "difficulty": 2,
+      "difficultyReason": "Reading and discussion; generally light.",
+      "group": "hum",
+      "brief": true
+    },
+    "ISLM 136": {
+      "title": "Biography of the Prophet",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "GSE",
+      "prereqs": [],
+      "majorGpa": false,
+      "category": "gse-hum",
+      "description": "Short summary (not in the programme booklet): The life of the Prophet Muhammad (PBUH) and its lessons.",
+      "difficulty": 2,
+      "difficultyReason": "Reading and discussion; generally light.",
+      "group": "hum",
+      "brief": true
+    },
+    "ISLM 141": {
+      "title": "Introduction to Shari’a",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "GSE",
+      "prereqs": [],
+      "majorGpa": false,
+      "category": "gse-hum",
+      "description": "Short summary (not in the programme booklet): Sources and principles of Islamic law.",
+      "difficulty": 2,
+      "difficultyReason": "Reading and discussion; generally light.",
+      "group": "hum",
+      "brief": true
+    },
+    "ISLM 252": {
+      "title": "Islamic Doctrine",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "GSE",
+      "prereqs": [],
+      "majorGpa": false,
+      "category": "gse-hum",
+      "description": "Short summary (not in the programme booklet): Foundations of Islamic belief (aqeedah).",
+      "difficulty": 2,
+      "difficultyReason": "Reading and discussion; generally light.",
+      "group": "hum",
+      "brief": true
+    },
+    "JAPN 101": {
+      "title": "Japanese Level I",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "GSE",
+      "prereqs": [],
+      "majorGpa": false,
+      "category": "gse-hum",
+      "description": "Short summary (not in the programme booklet): Beginner Japanese: kana, basic grammar and phrases.",
+      "difficulty": 2.5,
+      "difficultyReason": "New language from zero; regular vocabulary work matters.",
+      "group": "hum",
+      "brief": true
+    },
+    "KL 101": {
+      "title": "Korean Language",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "GSE",
+      "prereqs": [],
+      "majorGpa": false,
+      "category": "gse-hum",
+      "description": "Short summary (not in the programme booklet): Beginner Korean: Hangul, basic grammar and phrases.",
+      "difficulty": 2.5,
+      "difficultyReason": "New language from zero; regular vocabulary work matters.",
+      "group": "hum",
+      "brief": true
+    },
+    "LAW 101": {
+      "title": "Introduction to Legal Studies",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "GSE",
+      "prereqs": [],
+      "majorGpa": false,
+      "category": "gse-hum",
+      "description": "Short summary (not in the programme booklet): Basic legal concepts, sources of law and legal systems.",
+      "difficulty": 2,
+      "difficultyReason": "Reading and discussion; generally light.",
+      "group": "hum",
+      "brief": true
+    },
+    "LAW 102": {
+      "title": "History of Law",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "GSE",
+      "prereqs": [],
+      "majorGpa": false,
+      "category": "gse-hum",
+      "description": "Short summary (not in the programme booklet): How legal systems developed across civilisations.",
+      "difficulty": 2,
+      "difficultyReason": "Reading and discussion; generally light.",
+      "group": "hum",
+      "brief": true
+    },
+    "LAW 106": {
+      "title": "Constitutional Law I",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "GSE",
+      "prereqs": [],
+      "majorGpa": false,
+      "category": "gse-hum",
+      "description": "Short summary (not in the programme booklet): Constitutional principles and state institutions.",
+      "difficulty": 2,
+      "difficultyReason": "Reading and discussion; generally light.",
+      "group": "hum",
+      "brief": true
+    },
+    "PSYC 103": {
+      "title": "Introduction to Psychology",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "GSE",
+      "prereqs": [],
+      "majorGpa": false,
+      "category": "gse-hum",
+      "description": "Short summary (not in the programme booklet): Survey of behaviour, cognition, development and mental processes.",
+      "difficulty": 2,
+      "difficultyReason": "Reading and discussion; generally light.",
+      "group": "hum",
+      "brief": true
+    },
+    "PSYC 120": {
+      "title": "Psychology of Marriage",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "GSE",
+      "prereqs": [],
+      "majorGpa": false,
+      "category": "gse-hum",
+      "description": "Short summary (not in the programme booklet): Relationships, family dynamics and communication.",
+      "difficulty": 2,
+      "difficultyReason": "Reading and discussion; generally light.",
+      "group": "hum",
+      "brief": true
+    },
+    "PSYC 211": {
+      "title": "Educational Psychology",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "GSE",
+      "prereqs": [],
+      "majorGpa": false,
+      "category": "gse-hum",
+      "description": "Short summary (not in the programme booklet): Psychology applied to teaching and learning.",
+      "difficulty": 2,
+      "difficultyReason": "Reading and discussion; generally light.",
+      "group": "hum",
+      "brief": true
+    },
+    "SOCIO 161": {
+      "title": "Introduction to Sociology",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "GSE",
+      "prereqs": [],
+      "majorGpa": false,
+      "category": "gse-hum",
+      "description": "Short summary (not in the programme booklet): Society, culture, institutions and social change.",
+      "difficulty": 2,
+      "difficultyReason": "Reading and discussion; generally light.",
+      "group": "hum",
+      "brief": true
+    },
+    "SOCIO 181": {
+      "title": "Introduction to Anthropology",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "GSE",
+      "prereqs": [],
+      "majorGpa": false,
+      "category": "gse-hum",
+      "description": "Short summary (not in the programme booklet): Human cultures, kinship and social organisation.",
+      "difficulty": 2,
+      "difficultyReason": "Reading and discussion; generally light.",
+      "group": "hum",
+      "brief": true
+    },
+    "SOCIO 191": {
+      "title": "Citizenship, Identity and Globalization",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "GSE",
+      "prereqs": [],
+      "majorGpa": false,
+      "category": "gse-hum",
+      "description": "Short summary (not in the programme booklet): Identity and citizenship in a globalised world.",
+      "difficulty": 2,
+      "difficultyReason": "Reading and discussion; generally light.",
+      "group": "hum",
+      "brief": true
+    },
+    "SOCIO 224": {
+      "title": "Sociology of Health",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "GSE",
+      "prereqs": [],
+      "majorGpa": false,
+      "category": "gse-hum",
+      "description": "Short summary (not in the programme booklet): Social factors that shape health and illness.",
+      "difficulty": 2,
+      "difficultyReason": "Reading and discussion; generally light.",
+      "group": "hum",
+      "brief": true
+    },
+    "SOCIO 226": {
+      "title": "Sociology of Arabian Gulf",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "GSE",
+      "prereqs": [],
+      "majorGpa": false,
+      "category": "gse-hum",
+      "description": "Short summary (not in the programme booklet): Social structure and change in Gulf societies.",
+      "difficulty": 2,
+      "difficultyReason": "Reading and discussion; generally light.",
+      "group": "hum",
+      "brief": true
+    },
+    "SPAN 101": {
+      "title": "Spanish I",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "GSE",
+      "prereqs": [],
+      "majorGpa": false,
+      "category": "gse-hum",
+      "description": "Short summary (not in the programme booklet): Beginner Spanish: grammar, vocabulary and conversation.",
+      "difficulty": 2.5,
+      "difficultyReason": "New language from zero; regular vocabulary work matters.",
+      "group": "hum",
+      "brief": true
+    },
+    "TL 101": {
+      "title": "Turkish Language",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "GSE",
+      "prereqs": [],
+      "majorGpa": false,
+      "category": "gse-hum",
+      "description": "Short summary (not in the programme booklet): Beginner Turkish: grammar, vocabulary and conversation.",
+      "difficulty": 2.5,
+      "difficultyReason": "New language from zero; regular vocabulary work matters.",
+      "group": "hum",
+      "brief": true
+    },
+    "ME-1": {
+      "title": "ITXX Elective 1",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "ME",
+      "prereqs": [],
+      "majorGpa": true,
+      "category": "slot",
+      "description": "A placeholder for one of your four Major Electives. Drop any course from the Major electives list onto this term to replace it.",
+      "difficulty": 0,
+      "difficultyReason": "",
+      "slot": "ME"
+    },
+    "ME-2": {
+      "title": "ITXX Elective 2",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "ME",
+      "prereqs": [],
+      "majorGpa": true,
+      "category": "slot",
+      "description": "A placeholder for one of your four Major Electives. Drop any course from the Major electives list onto this term to replace it.",
+      "difficulty": 0,
+      "difficultyReason": "",
+      "slot": "ME"
+    },
+    "ME-3": {
+      "title": "ITXX Elective 3",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "ME",
+      "prereqs": [],
+      "majorGpa": true,
+      "category": "slot",
+      "description": "A placeholder for one of your four Major Electives. Drop any course from the Major electives list onto this term to replace it.",
+      "difficulty": 0,
+      "difficultyReason": "",
+      "slot": "ME"
+    },
+    "ME-4": {
+      "title": "ITXX Elective 4",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "ME",
+      "prereqs": [],
+      "majorGpa": true,
+      "category": "slot",
+      "description": "A placeholder for one of your four Major Electives. Drop any course from the Major electives list onto this term to replace it.",
+      "difficulty": 0,
+      "difficultyReason": "",
+      "slot": "ME"
+    },
+    "GSE-H": {
+      "title": "Humanities / Social Sciences",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "GSE",
+      "prereqs": [],
+      "majorGpa": false,
+      "category": "slot",
+      "description": "A placeholder for your Humanities or Social Science general studies elective. Drop one from the list onto this term to replace it.",
+      "difficulty": 0,
+      "difficultyReason": "",
+      "slot": "GSE-H"
+    },
+    "GSE-S": {
+      "title": "Science Elective",
+      "lec": 3,
+      "prac": 0,
+      "credits": 4,
+      "type": "GSE",
+      "prereqs": [],
+      "majorGpa": false,
+      "category": "slot",
+      "description": "A placeholder for your science general studies elective (suggested: CHEMY 101, BIOLS 102 or PHYCS 102). Drop one onto this term to replace it.",
+      "difficulty": 0,
+      "difficultyReason": "",
+      "slot": "GSE-S"
+    },
+    "GSE-B": {
+      "title": "Business Elective",
+      "lec": 3,
+      "prac": 0,
+      "credits": 3,
+      "type": "GSE",
+      "prereqs": [],
+      "majorGpa": false,
+      "category": "slot",
+      "description": "A placeholder for your business general studies elective (suggested: ACC 112, MGT 230, MKT 261 or ECON 140). Drop one onto this term to replace it.",
+      "difficulty": 0,
+      "difficultyReason": "",
+      "slot": "GSE-B"
+    }
+  }
+}

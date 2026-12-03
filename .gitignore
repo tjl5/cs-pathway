@@ -1,0 +1,6 @@
+node_modules
+dist
+.DS_Store
+*.local
+# Source material kept locally only (contains personal schedule data)
+reference/
